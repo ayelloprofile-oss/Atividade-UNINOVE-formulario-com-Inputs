@@ -1,0 +1,106 @@
+body{
+
+background: #ff5100;
+background: linear-gradient(90deg, rgb(255, 115, 0) 0%, rgb(0, 0, 0) 51%, rgb(255, 255, 255) 100%);
+
+}
+
+
+
+h1{
+text-align: center;
+ font-family: "Quicksand", sans-serif;
+ font-size: 54PX;
+color: rgb(0, 255, 34);
+}
+
+p{
+text-align: center;
+color: white;
+font-size: 23px;
+ font-family: "Quicksand", sans-serif;
+
+}
+
+
+h2{
+font-family: "Quicksand", sans-serif;
+font-size: 30px;
+text-align: center;
+color: white;
+
+
+}
+span{
+
+    color: rgb(0, 255, 76);
+}
+
+.container{
+    text-align: center;
+
+    width:400px;
+
+    margin:auto;
+
+    margin-top:50px;
+
+    background:transparent;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    color: white
+    
+}
+
+label{
+
+    font-size: 25px;
+    font-family: "Quicksand", sans-serif;
+}
+
+
+input{
+
+border-radius: 40px;
+text-align: center;
+
+
+}
+
+::placeholder{
+    font-family: "Quicksand", sans-serif;
+
+    text-align: center;
+}
+
+button{
+
+
+    background-color: red;
+    border-radius: 34px;
+}
+
+
+label{
+
+    color: rgb(0, 255, 21);
+}
+
+#resultado{
+
+font-family: "Quicksand", sans-serif;
+    
+    left: 900px;
+    color: rgb(225, 0, 255);
+text-align: center;
+    
+    
+}
+

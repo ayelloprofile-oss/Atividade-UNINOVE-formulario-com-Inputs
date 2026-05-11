@@ -1,0 +1,5 @@
+Nesta atividade da faculdade, o professor propôs o desenvolvimento de formulários em HTML para praticar a utilização de diferentes tipos de inputs. Pensando em criar algo além de um formulário padrão, tive a ideia de desenvolver um sistema simples de aluguel de carros, trazendo uma funcionalidade mais próxima de uma aplicação real.
+
+Além da estrutura dos formulários, também procurei ir além da proposta inicial realizando a manipulação de dados em JavaScript, permitindo que as informações fossem utilizadas entre as páginas do sistema. Durante a atividade, foram utilizados campos para nome, RG, telefone, seleção de veículos e outras opções relacionadas ao aluguel.
+
+A proposta contribuiu para o aprendizado sobre formulários, organização de páginas web e manipulação de dados de forma prática e funcional.
